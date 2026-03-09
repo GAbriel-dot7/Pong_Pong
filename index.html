@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PONG — Brasil</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Contêiner principal centraliza o jogo na tela -->
+  <div class="game-wrapper">
+
+    <!-- Cabeçalho: nomes dos jogadores e seus controles -->
+    <header class="game-header">
+      <div class="player-info left">
+        <span class="player-label" id="labelP1">JOGADOR 1</span>
+        <span class="controls-hint">W / S</span>
+      </div>
+
+      <h1 class="game-title">PONG</h1>
+
+      <div class="player-info right">
+        <span class="player-label" id="labelP2">JOGADOR 2</span>
+        <span class="controls-hint">↑ / ↓</span>
+      </div>
+    </header>
+
+    <!-- Canvas onde todo o jogo é desenhado via JavaScript -->
+    <canvas id="gameCanvas" width="800" height="400"></canvas>
+
+    <!-- Rodapé com instrução contextual (atualizado pelo JS) -->
+    <footer class="game-footer">
+      <span id="footerMessage"></span>
+    </footer>
+
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
